@@ -1,8 +1,8 @@
 Welcome to the *misFinder* wiki!
 
-*Release Notes:*
+*Release Notes:
 
-v0.4.05.01
+* v0.4.05.01
 May 31, 2015
 	(1) Updated the identification method for misjoins using multiple aligned reads;
 	(2) Used a read buffer to speed up the computation while loading reads data;
